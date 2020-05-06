@@ -2,6 +2,7 @@
 
 ## ## General public
 1. Paper graph a la [ICLR Virtual](https://iclr.cc/virtual/paper_vis.html).
+   1. [Synced post](https://syncedreview.com/2020/05/04/iclr-2020-virtual-conference-openly-available-online-no-best-paper-awards-this-year/) after the conference.
 2. Paper boxes:
    1. Title
    2. Authors
