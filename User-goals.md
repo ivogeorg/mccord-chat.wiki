@@ -1,1 +1,20 @@
-Blah-blah TODO
+# # User goals
+
+1. Paper graph a la [ICLR Virtual](https://iclr.cc/virtual/paper_vis.html).
+2. Paper boxes:
+   1. Title
+   2. Authors
+   3. Stats
+   4. Figures
+   5. Summary
+3. Terminology.
+   1. Index
+   2. Tags
+   3. Deep provenance
+      1. Within dataset
+      2. Absolute
+4. Citation network.
+   1. Show gaps
+5. Questions on CoV, COVID-19, and all related matters.
+6. Most authoritative sources of information.
+7. Latest news.
