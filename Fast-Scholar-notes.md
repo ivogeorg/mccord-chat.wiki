@@ -1,0 +1,1 @@
+Fast Scholar will be a Marsian School project and service. This project will be breaking ground on some of the features, and might eventually migrate to the official Fast Scholar page.
