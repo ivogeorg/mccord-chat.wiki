@@ -1,0 +1,9 @@
+Welcome to the mccord-chat wiki!
+
+# # TL;DR
+The McCord Chat bot is a conversational agent to make accessible the dynamically updated [CORD19 dataset](https://www.semanticscholar.org/cord19) to the public through natural chat.
+
+# # Pages
+1. What user goals will the bot help achieve?
+2. Analysis of the CORD19 dataset and its subsets.
+3. Elements of Fast Scholar that this project will explore and initiate.
