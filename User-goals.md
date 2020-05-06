@@ -20,6 +20,7 @@
 5. Questions on CoV, COVID-19, and all related matters.
 6. Most authoritative sources of information.
 7. Latest news.
+8. Describe your symptoms.
 
 ## ## Science community
 
