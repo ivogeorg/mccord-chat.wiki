@@ -1,5 +1,6 @@
 # # User goals
 
+## ## General public
 1. Paper graph a la [ICLR Virtual](https://iclr.cc/virtual/paper_vis.html).
 2. Paper boxes:
    1. Title
@@ -18,3 +19,11 @@
 5. Questions on CoV, COVID-19, and all related matters.
 6. Most authoritative sources of information.
 7. Latest news.
+
+## ## Science community
+
+**TODO**
+
+## ## Medical community
+
+**TODO**
