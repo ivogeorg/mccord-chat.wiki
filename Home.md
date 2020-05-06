@@ -5,5 +5,5 @@ The McCord Chat bot is a conversational agent to make accessible the dynamically
 
 # # Pages
 1. What [user goals](https://github.com/ivogeorg/mccord-chat/wiki/User-goals) will the bot help achieve?
-2. Analysis of the CORD19 dataset and its subsets.
-3. Elements of Fast Scholar that this project will explore and initiate.
+2. Analysis of the [CORD19 dataset](https://github.com/ivogeorg/mccord-chat/wiki/CORD19) and its subsets.
+3. Elements of [Fast Scholar](https://github.com/ivogeorg/mccord-chat/wiki/Fast-scholar-notes) that this project will explore and initiate.
