@@ -21,6 +21,8 @@
 6. Most authoritative sources of information.
 7. Latest news.
 8. Describe your symptoms.
+9. Visualization (probably the most important)
+   1. **TODO** start gathering open COVID-19 related visualizations (there are even running projects which update dynamically).
 
 ## ## Scientific & medical community
 (In addition to [General](#-general))
