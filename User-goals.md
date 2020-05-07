@@ -23,6 +23,9 @@
 8. Describe your symptoms.
 9. Visualization (probably the most important)
    1. **TODO** start gathering open COVID-19 related visualizations (there are even running projects which update dynamically).
+10. Education.
+    1. About the specific topic (CoV, COVID-19, and related).
+    2. **The scientific method!**
 
 ## ## Scientific & medical community
 (In addition to [General](#-general))
