@@ -23,5 +23,5 @@
 8. Describe your symptoms.
 
 ## ## Scientific & medical community
-(In addition to [General](#general))
+(In addition to [General](#-general))
 1. Research & discovery through chat + canvas.
