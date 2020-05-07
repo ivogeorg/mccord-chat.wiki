@@ -1,6 +1,6 @@
 # # User goals
 
-## ## General public
+## ## General
 1. Paper graph a la [ICLR Virtual](https://iclr.cc/virtual/paper_vis.html).
    1. [Synced post](https://syncedreview.com/2020/05/04/iclr-2020-virtual-conference-openly-available-online-no-best-paper-awards-this-year/) after the conference.
 2. Paper boxes:
@@ -22,10 +22,6 @@
 7. Latest news.
 8. Describe your symptoms.
 
-## ## Science community
-
-**TODO**
-
-## ## Medical community
-
-**TODO**
+## ## Scientific & medical community
+(In addition to [General](#general))
+1. Research & discovery through chat + canvas.
