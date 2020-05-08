@@ -30,3 +30,5 @@
 ## ## Scientific & medical community
 (In addition to [General](#-general))
 1. Research & discovery through chat + canvas.
+2. Hypothesis generation.
+
