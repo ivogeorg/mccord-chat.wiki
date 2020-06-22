@@ -18,9 +18,11 @@
       > These embeddings can be visualized using the TensorFlow Embedding Projector. You can explore the CORD-19 embeddings to see which tokens in the vocabulary appear close by in the embedding space.  
       > 
       > Check out the [CORD-19 embedding projector](http://projector.tensorflow.org/?config=https://storage.googleapis.com/tfhub-examples/tensorflow/cord-19/swivel-128d/3/tensorboard/projector_config.json).  
-   2. Representation:  
-      1. Text (that is, textual features) -->   
-      2. High-fidelity representation (non-dyadic graph, graph with relation nodes, etc) which captures unambiguous mechanistic detail -->   
-      3. Numeric embeddings.  
-   3. **Might the representation, which includes the neural structure, be able to at the very least _bias_ and at the very most _precisely localize_ the structural modification effect that the error/reinforcement signal has on the network?**  
+
+## Representation
+1. The representation of scientific information from academic papers:
+   1. Text (that is, textual features) -->   
+   2. High-fidelity representation (non-dyadic graph, graph with relation nodes, etc) which captures unambiguous mechanistic detail -->   
+   3. Numeric embeddings.  
+2. **Might the representation, which includes the neural structure, be able to at the very least _bias_ and at the very most _precisely localize_ the structural modification effect that the error/reinforcement signal has on the network?**  
 
