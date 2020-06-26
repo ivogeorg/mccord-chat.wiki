@@ -12,3 +12,5 @@
    5. NLG and speech generation.  
    6. TED policy.  
 6. UI and interaction.  
+7. Assistant continuous learning.  
+8. Assistant learning from conversation.  (Reinforcement learning with self-attention and structural evolution.)  
