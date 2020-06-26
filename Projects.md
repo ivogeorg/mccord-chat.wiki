@@ -3,7 +3,7 @@
 1. Unsupervised segmentation of paper page-images (PDF-to-img) of the CORD-19 collection.  
 2. Supervised fine-tuning dataset based on AllenNLP.  
 3. Alternative CORD-19 embedding, truer to the scientific conceptual space.  
-4. Mining of open questions (graphs?).
+4. Knowledge space construction & mining of open questions with graph patterns.
 5. Assistant: what are the components?
    1. Pretrained model for DIET. _How to assemble a large enough corpus of biomedical literature?_  
    2. NLU intents & entities.  
